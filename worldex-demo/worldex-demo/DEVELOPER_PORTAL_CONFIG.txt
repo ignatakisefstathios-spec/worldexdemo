@@ -1,0 +1,247 @@
+# Worldex Mini App - Developer Portal Configuration
+# Use these values to fill in the World App developer portal
+
+## ============================================================================
+## BASIC INFORMATION
+## ============================================================================
+
+App name:
+Worldex
+
+App URL:
+https://worldex-demo.vercel.app/
+(Replace with your actual Vercel URL after deployment)
+
+App Official Address:
+0x0000000000000000000000000000000000000000
+(Replace with your actual wallet address for receiving payments/tips)
+
+## ============================================================================
+## MINI APP CONFIGURATION
+## ============================================================================
+
+[✓] This is a Mini App (toggle ON)
+[ ] Compliance (toggle OFF - unless you have gambling/paid features)
+[✓] Verified humans only (toggle ON - this is Worldex's key feature!)
+
+Category:
+Earn
+
+## ============================================================================
+## SUPPORT
+## ============================================================================
+
+Support Type: Link
+
+Support URL:
+https://docs.worldex.finance/support
+(Or use: https://t.me/worldexsupport)
+
+## ============================================================================
+## CONTENT CARD IMAGE
+## ============================================================================
+
+Dimensions: 348px width × 240px height
+
+Description: This image appears in the Mini App Store listing.
+
+RECOMMENDED DESIGN:
+- Background: Dark gradient (#0e0e0e to #1a1919)
+- Title: "Worldex" in white, bold
+- Subtitle: "Verified Human DeFi" in purple (#aca3ff)
+- Visual: Abstract geometric shapes or wallet/lock icon
+- Badge: "World ID Required" small badge
+
+I'll generate this image for you below.
+
+## ============================================================================
+## SUPPORTED COUNTRIES
+## ============================================================================
+
+Select: All countries (or choose specific regions)
+
+Recommended: Start with these major markets:
+- United States
+- United Kingdom
+- Germany
+- France
+- Spain
+- Portugal
+- Netherlands
+- Singapore
+- Japan
+- Brazil
+- Mexico
+
+## ============================================================================
+## SUPPORTED LANGUAGES
+## ============================================================================
+
+Primary: English (UK) ✓
+
+Add these for broader reach:
+- English (US)
+- Spanish
+- Portuguese
+- German
+- French
+
+## ============================================================================
+## LOCALISATIONS (English)
+## ============================================================================
+
+---
+### English (UK) / English (US)
+---
+
+App Name:
+Worldex
+
+Short Name:
+Worldex
+
+App Tag Line:
+Verified Human DeFi
+
+Description:
+Worldex is the first identity-verified DeFi super-app built exclusively for World Chain. Access institutional-grade yield, mint Euro-backed stablecoins (SWLD), and trade with MEV protection — all gated for verified humans only.
+
+Key features:
+• World ID verification required for all sensitive operations
+• Earn up to 24% APY on staking strategies
+• Mint SWLD stablecoin with 150%+ collateralization
+• Gasless transactions for verified users
+• Protocol insurance via Safety Pool
+
+Your World ID unlocks premium DeFi that's bot-resistant and Sybil-proof.
+
+## ============================================================================
+## SHOWCASE IMAGES (5 Screenshots)
+## ============================================================================
+
+Upload 5 screenshots of your app:
+
+1. **Dashboard Screen** - Portfolio value, asset breakdown, yield card
+   File: screenshot-1-dashboard.png
+   
+2. **Earn Screen** - Staking strategies with APYs
+   File: screenshot-2-earn.png
+   
+3. **Swap Screen** - Token swapping interface
+   File: screenshot-3-swap.png
+   
+4. **Safety Pool Screen** - Insurance staking
+   File: screenshot-4-safety.png
+   
+5. **Wallet Screen** - Assets and transactions
+   File: screenshot-5-wallet.png
+
+SPECIFICATIONS:
+- Resolution: 1280×720 or 1920×1080
+- Aspect ratio: 16:9
+- Format: PNG or JPG
+- No transparent backgrounds
+
+## ============================================================================
+## META TAG IMAGE
+## ============================================================================
+
+Dimensions: 1200×630px (Open Graph standard)
+
+Description: This image appears when sharing the app link on social media.
+
+RECOMMENDED DESIGN:
+- Large "Worldex" logo/text
+- "Verified Human DeFi" tagline
+- Purple gradient accent
+- Dark background matching app theme
+- World Chain logo (optional)
+
+## ============================================================================
+## ADDITIONAL METADATA (For Manifest)
+## ============================================================================
+
+{
+  "app_id": "worldex_protocol_defi_v1",
+  "name": "Worldex",
+  "short_name": "Worldex",
+  "description": "Identity-verified DeFi super-app for World Chain",
+  "version": "1.0.0",
+  "category": "Earn",
+  "author": "Worldex Protocol",
+  "website": "https://worldex.finance",
+  "support_email": "support@worldex.finance",
+  "support_url": "https://docs.worldex.finance",
+  
+  "permissions": [
+    "wallet_auth",
+    "verify"
+  ],
+  
+  "required_world_id": true,
+  "world_id_actions": [
+    "worldex_protocol_access",
+    "worldex_staking_action",
+    "worldex_governance_vote"
+  ],
+  
+  "supported_chains": ["world_chain"],
+  "chain_id": 480,
+  
+  "features": {
+    "gasless_transactions": true,
+    "permit2": true
+  },
+  
+  "keywords": [
+    "defi",
+    "yield",
+    "staking",
+    "stablecoin",
+    "worldcoin",
+    "world chain",
+    "verified",
+    "institutional",
+    "arbitrage",
+    "insurance"
+  ],
+  
+  "content_rating": "Mature",
+  "is_mini_app": true,
+  "verified_only": true
+}
+
+## ============================================================================
+## QUICK START CHECKLIST
+## ============================================================================
+
+Before submitting:
+
+[ ] Deploy app to Vercel (get live URL)
+[ ] Take 5 screenshots of all screens
+[ ] Create content card image (348×240)
+[ ] Create meta tag image (1200×630)
+[ ] Fill in all text fields above
+[ ] Verify World ID toggle is ON
+[ ] Test the app on mobile
+[ ] Click "Save changes"
+[ ] Click "Submit for review"
+
+## ============================================================================
+## NOTES FOR REVIEWER
+## ============================================================================
+
+What makes Worldex special:
+1. First DeFi protocol requiring World ID for all operations
+2. Anti-bot/Sybil by design - only verified humans can stake
+3. Institutional-grade security with 150%+ collateralization
+4. Gasless transactions for verified users
+5. MiCA-compliant Euro stablecoin (SWLD)
+
+Compliance:
+- No gambling features
+- No in-app purchases
+- All financial risks disclosed
+- Users must be 18+
+
+## ============================================================================

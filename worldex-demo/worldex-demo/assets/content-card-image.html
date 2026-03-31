@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 348px;
+      height: 240px;
+      background: linear-gradient(135deg, #0e0e0e 0%, #1a1919 50%, #131313 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    /* Geometric background pattern */
+    .bg-pattern {
+      position: absolute;
+      width: 200%;
+      height: 200%;
+      background: 
+        radial-gradient(circle at 20% 80%, rgba(172, 163, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(111, 92, 244, 0.1) 0%, transparent 50%);
+    }
+    
+    .logo-container {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+    
+    .logo-icon {
+      width: 64px;
+      height: 64px;
+      background: linear-gradient(135deg, #aca3ff 0%, #6f5cf4 100%);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      box-shadow: 0 8px 32px rgba(172, 163, 255, 0.3);
+    }
+    
+    .logo-icon svg {
+      width: 36px;
+      height: 36px;
+    }
+    
+    .app-name {
+      font-size: 32px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.5px;
+      margin-bottom: 4px;
+    }
+    
+    .tagline {
+      font-size: 12px;
+      font-weight: 600;
+      color: #aca3ff;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    
+    .verified-badge {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(172, 163, 255, 0.15);
+      border: 1px solid rgba(172, 163, 255, 0.3);
+      padding: 6px 12px;
+      border-radius: 20px;
+    }
+    
+    .verified-badge svg {
+      width: 14px;
+      height: 14px;
+      fill: #aca3ff;
+    }
+    
+    .verified-badge span {
+      font-size: 10px;
+      font-weight: 700;
+      color: #aca3ff;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    /* Corner decorations */
+    .corner {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      border: 2px solid rgba(172, 163, 255, 0.2);
+    }
+    
+    .corner-tl { top: 16px; left: 16px; border-right: none; border-bottom: none; }
+    .corner-tr { top: 16px; right: 16px; border-left: none; border-bottom: none; }
+    .corner-bl { bottom: 16px; left: 16px; border-right: none; border-top: none; }
+    .corner-br { bottom: 16px; right: 16px; border-left: none; border-top: none; }
+  </style>
+</head>
+<body>
+  <div class="bg-pattern"></div>
+  
+  <div class="corner corner-tl"></div>
+  <div class="corner corner-tr"></div>
+  <div class="corner corner-bl"></div>
+  <div class="corner corner-br"></div>
+  
+  <div class="logo-container">
+    <div class="logo-icon">
+      <svg viewBox="0 0 36 36" fill="none">
+        <path d="M18 4L30 12V24L18 32L6 24V12L18 4Z" stroke="white" stroke-width="2" fill="none"/>
+        <path d="M18 10L24 14V22L18 26L12 22V14L18 10Z" fill="white"/>
+      </svg>
+    </div>
+    <h1 class="app-name">Worldex</h1>
+    <p class="tagline">Verified Human DeFi</p>
+  </div>
+  
+  <div class="verified-badge">
+    <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+    <span>World ID Required</span>
+  </div>
+</body>
+</html>
